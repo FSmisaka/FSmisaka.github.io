@@ -11,12 +11,20 @@
 #   file    – (optional) slug of the markdown review in _papers/ directory
 #   url     – (optional) external link to the paper
 
+- title: "Learning to Reason with Predictive Gains for Generative Recommendation"
+  year: 2026
+  category: "recommender-system"
+  model: "GainReason"
+  venue: "arXiv"
+  excerpt: "【20261203】提出一种句子级信用分配的方案，即有句子相比没有句子在 Teacher Forcing 下预测 SID 的似然概率之差；作者在理论上证明了方法与的等价性"
+  file: "2026-gainreason-review"
+
 - title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"
   year: 2024
   category: "reinforcement-learning"
   model: "GRPO"
   venue: "arXiv"
-  excerpt: "【20261009】"
+  excerpt: "【20261009】Advantage"
   file: "2024-grpo-review"
 
 - title: "Think Before Recommend: Unleashing the Latent Reasoning Power for Sequential Recommendation"
