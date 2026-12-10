@@ -5,8 +5,8 @@ main:
   - title: "About Me"
     url: /
 
-  - title: "Projects"
-    url: /projects/
+  # - title: "Projects"
+  #   url: /projects/
 
   - title: "Hand-Roll"
     url: /handroll/
@@ -20,8 +20,8 @@ main:
   - title: "Awards"
     url: /awards/
 
-  - title: "Travel"
-    url: /travel/
+  # - title: "Travel"
+  #   url: /travel/
 
-  - title: "Hobbies"
-    url: /hobbies/
+  # - title: "Hobbies"
+  #   url: /hobbies/

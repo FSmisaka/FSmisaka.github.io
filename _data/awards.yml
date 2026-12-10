@@ -1,0 +1,130 @@
+# Entries in each section run from newest to oldest.
+scholarships:
+  - date: "2024–2025"
+    school: Beihang
+    title: Academic Merit Scholarship
+  - date: "2024–2025"
+    school: Beihang
+    title: Scholarship for Excellence in Academic Competitions
+  - date: "2024–2025"
+    school: Beihang
+    title: Leadership & Service Scholarship
+  - date: "2023–2024"
+    school: Beihang
+    title: National Scholarship
+    featured: true
+  - date: "2023–2024"
+    school: Beihang
+    title: Academic Merit Scholarship
+  - date: "2023–2024"
+    school: Beihang
+    title: Scholarship for Excellence in Academic Competitions
+  - date: "2023–2024"
+    school: Beihang
+    title: Leadership & Service Scholarship
+  - date: "2022–2023"
+    school: Beihang
+    title: National Scholarship
+    featured: true
+  - date: "2022–2023"
+    school: Beihang
+    title: Academic Merit Scholarship
+  - date: "2022–2023"
+    school: Beihang
+    title: Scholarship for Excellence in Academic Competitions
+  - date: "2022–2023"
+    school: Beihang
+    title: Leadership & Service Scholarship
+  - date: "2019–2020"
+    school: PKU High School
+    title: Peigeng Zhou Scholarship
+
+honors:
+  - date: "2024–2025"
+    school: Beihang
+    title: Merit Student
+  - date: "2024–2025"
+    school: Beihang
+    title: Outstanding Graduate
+  - date: "2023–2024"
+    school: Beihang
+    title: The School's Highest Honor
+    featured: true
+  - date: "2023–2024"
+    school: Beihang
+    title: Merit Student
+  - date: "2023–2024"
+    school: Beihang
+    title: Outstanding Student
+  - date: "2022–2023"
+    school: Beihang
+    title: Merit Student
+  - date: "2022–2023"
+    school: Beihang
+    title: Outstanding Student
+  - date: "2022–2023"
+    school: Beihang
+    title: Outstanding Youth League Member
+  - date: "2021–2022"
+    school: PKU High School
+    title: Merit Student
+  - date: "2017–2018"
+    school: PKU High School
+    title: Merit Student
+  - date: "2016–2017"
+    school: PKU High School
+    title: Merit Student
+  - date: "2015–2016"
+    school: PKU Elementary School
+    title: Merit Student
+  - date: "2014–2015"
+    school: PKU Elementary School
+    title: Merit Student
+  - date: "2013–2014"
+    school: PKU Elementary School
+    title: Merit Student
+
+competitions:
+  - date: May 2025
+    school: Beihang
+    title: National 🥇, China National College Student Competition on Energy Economics
+  - date: Nov 2024
+    school: Beihang
+    title: National 🥈, "Challenge Cup" National College Student Extracurricular Academic and Technological Works Competition
+  - date: Oct 2024
+    school: Beihang
+    title: Provincial 🥇, China Undergraduate Mathematical Contest in Modeling
+  - date: Sep 2024
+    school: Beihang
+    title: Provincial 🥈, China International College Students’ Innovation Competition
+  - date: May 2024
+    school: Beihang
+    title: International Honorable Mention 🏅, Interdisciplinary Contest in Modeling
+  - date: Dec 2023
+    school: Beihang
+    title: Provincial 🥇, The Chinese Mathematics Competitions
+  - date: Oct 2023
+    school: Beihang
+    title: Provincial 🥇, China Undergraduate Mathematical Contest in Modeling
+  - date: Mar 2023
+    school: Beihang
+    title: Provincial 🥇, The Chinese Mathematics Competitions
+  - date: Jan 2022
+    school: PKU High School
+    title: Outstanding Camper 🏅, PKU Winter Camp for Outstanding High School Students
+  - date: Oct 2020
+    school: PKU High School
+    title: Provincial 🥉, National High School Mathematics League
+  - date: Dec 2017
+    school: PKU High School
+    title: Provincial 🥈, Junior Group, National Olympiad in Informatics in Provinces
+
+# References for competition names and award levels:
+# https://www.cup.edu.cn/sba/docs/2025-04/415d813c359d4887aca5b187eeb919ae.pdf#page=1
+# https://news.buaa.edu.cn/info/1002/66045.htm
+# https://icsr.zju.edu.cn/icsren/2025/0127/c74584a3013576/page.htm
+# https://www.mcm.edu.cn/index_en.html
+# https://www.cmathc.org.cn/jianjie/
+# https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php
+# https://cy.ncss.cn/en/notifications/2c9583328ffafb780190051f2c5d0002
+# https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202405/t20240529_3698286.html

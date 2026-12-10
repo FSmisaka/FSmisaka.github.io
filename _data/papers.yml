@@ -16,7 +16,7 @@
   category: "recommender-system"
   model: "GainReason"
   venue: "arXiv"
-  excerpt: "【20261203】提出一种句子级信用分配的方案，即有句子相比没有句子在 Teacher Forcing 下预测 SID 的似然概率之差；作者在理论上证明了方法与的等价性"
+  excerpt: "【20261203】提出一种句子级信用分配的方案，即有句子相比没有句子在 Teacher Forcing 下预测 SID 的似然概率之差；作者在理论上证明了最大化 Predictive Gain 与最小化推理后预测分布与真实下一物品分布之间的 KL 散度的等价性"
   file: "2026-gainreason-review"
 
 - title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"

@@ -10,11 +10,11 @@ redirect_from:
 
 <h1 id="about-me">About Me</h1>
 
-<p>Here is <strong>Yiyao Wang (York, 王羿珧)</strong>.</p>
+<p>I'm <strong>Yiyao Wang (王羿珧)</strong>, a master's student in Management Science and Engineering at <strong>Tsinghua University</strong>'s School of Economics and Management. I did my undergrad in Management Information Systems at <strong>Beihang University</strong>'s School of Economics and Management. I also do some research at <a href="https://www.thuir.cn/"><strong>THUIR</strong></a>.</p>
 
-<p>I am a student blablabla</p>
+<p>I'm interested in <strong>generative recommendation</strong>, especially how LLMs reason about what to recommend based on a user's past interactions. For fine ranking, I'm curious how a single model can learn from both behavior sequences and non-sequential features. I also keep up with new <strong>RLVR</strong> methods for training reasoning models and like reading about Agents and recursive self-improvement.</p>
 
-<p>I am always open to discussions and collaborations. Feel free to reach out to me at york2004cn@163.com</p>
+<address>If you'd like to chat, you can reach me at <a href="mailto:york2004cn@163.com">york2004cn@163.com</a>.</address>
 
 <hr />
 
@@ -34,7 +34,7 @@ redirect_from:
   <li>
     <img class="edu-logo" src="{{ '/images/schools/beihang-logo.png' | relative_url }}" alt="Beihang University logo">
     <span class="edu-time">2022-2026</span>
-    <span class="edu-school"><strong>Beihang University</strong> &emsp; Management Information System</span>
+    <span class="edu-school"><strong>Beihang University</strong> &emsp; Management Information Systems</span>
   </li>
   <li>
     <img class="edu-logo" src="{{ '/images/schools/tsinghua-logo.png' | relative_url }}" alt="Tsinghua University logo">
@@ -48,11 +48,8 @@ redirect_from:
 <h2 id="research-interests">Research Interests</h2>
 
 <ul>
-  <li>Statistical Machine Learning</li>
-  <li>Deep Learning &amp; Large Language Models</li>
-  <li>Recommender Systems &amp; LLM4Rec</li>
-  <li>Inference Acceleration</li>
-  <li>Agent Memory</li>
+  <li>Generative Recommendation</li>
+  <li>RLVR, especially reward design for generative recommendation.</li>
 </ul>
 
 <hr />
@@ -67,7 +64,7 @@ redirect_from:
   <!-- ── GitHub ── -->
   <section class="ledger-block" aria-labelledby="ledger-github-title">
     <header class="ledger-block__head">
-      <h3 class="ledger-block__title" id="ledger-github-title">GitHub <span class="ledger-block__title-sub">— contribution wall</span></h3>
+      <h3 class="ledger-block__title" id="ledger-github-title">GitHub <span class="ledger-block__title-sub">contribution wall</span></h3>
       <nav class="ledger-years" id="gh-years" aria-label="Select contribution year"></nav>
     </header>
 
@@ -90,7 +87,7 @@ redirect_from:
   <!-- ── LeetCode ── -->
   <section class="ledger-block" aria-labelledby="ledger-leetcode-title">
     <header class="ledger-block__head">
-      <h3 class="ledger-block__title" id="ledger-leetcode-title">LeetCode <span class="ledger-block__title-sub">— practice log</span></h3>
+      <h3 class="ledger-block__title" id="ledger-leetcode-title">LeetCode <span class="ledger-block__title-sub">practice log</span></h3>
       <nav class="ledger-years" id="lc-years" aria-label="Select practice year"></nav>
     </header>
 
