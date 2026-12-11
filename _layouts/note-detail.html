@@ -3,11 +3,13 @@ layout: default
 ---
 
 {% include base_path %}
+{% assign back_url = page.parent_note_url | default: '/notes/' %}
+{% assign back_title = page.parent_note_title | default: 'Notes' %}
 
 <article itemscope itemtype="http://schema.org/CreativeWork">
   <div class="article-wrap" itemprop="text">
 
-    <p class="detail-back"><a href="{{ '/notes/' | relative_url }}">&larr; Notes</a></p>
+    <p class="detail-back"><a href="{{ back_url | relative_url }}">&larr; {{ back_title }}</a></p>
 
     <header class="detail-header">
       <h1 class="detail-title" itemprop="headline">{{ page.title }}</h1>
@@ -21,7 +23,7 @@ layout: default
       {{ content }}
     </div>
 
-    <p class="detail-back"><a href="{{ '/notes/' | relative_url }}">&larr; Back to Notes</a></p>
+    <p class="detail-back"><a href="{{ back_url | relative_url }}">&larr; Back to {{ back_title }}</a></p>
   </div><!-- /.article-wrap -->
 </article>
 
