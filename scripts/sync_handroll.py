@@ -39,6 +39,14 @@ RECSYS_TITLES = {
     "xdeepfm": "xDeepFM",
     "din": "DIN",
     "autoint": "AutoInt",
+    "dien": "DIEN",
+    "sim": "SIM",
+    "sasrec": "SASRec",
+    "caser": "Caser",
+    "gru4rec": "GRU4Rec",
+    "mmoe": "MMoE",
+    "ple": "PLE",
+    "esmm": "ESMM",
 }
 
 
