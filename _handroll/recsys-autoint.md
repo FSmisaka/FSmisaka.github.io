@@ -80,4 +80,5 @@ class AutoInt(RankingModel):
 
 def build_autoint_model(feature_columns, model_config):
     return AutoInt(feature_columns, model_config), None, None
+
 ```

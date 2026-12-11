@@ -59,4 +59,5 @@ class XDeepFM(RankingModel):
 
 def build_xdeepfm_model(feature_columns, model_config):
     return XDeepFM(feature_columns, model_config), None, None
+
 ```

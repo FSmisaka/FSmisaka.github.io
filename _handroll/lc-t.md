@@ -2,8 +2,8 @@
 layout: handroll-detail
 title: "【T】字符串匹配-KMP算法"
 section: leetcode
-date: 2026-03-22
-order: 20260322
+date: 2023-07-24
+order: 20230724
 source: "https://github.com/FSmisaka/Algorithm/blob/main/DataStructure/01%20ArraysAndStrings/%E3%80%90T%E3%80%91%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%8C%B9%E9%85%8D-KMP%E7%AE%97%E6%B3%95.md"
 ---
 

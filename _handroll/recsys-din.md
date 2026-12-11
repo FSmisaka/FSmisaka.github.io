@@ -70,4 +70,5 @@ class DIN(RankingModel):
 
 def build_din_model(feature_columns, model_config):
     return DIN(feature_columns, model_config), None, None
+
 ```

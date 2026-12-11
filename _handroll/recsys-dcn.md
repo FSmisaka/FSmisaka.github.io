@@ -70,4 +70,5 @@ class DeepCrossNetwork(RankingModel):
 
 def build_dcn_model(feature_columns, model_config):
     return DeepCrossNetwork(feature_columns, model_config), None, None
+
 ```

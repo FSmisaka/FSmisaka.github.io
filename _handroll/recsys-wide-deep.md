@@ -59,4 +59,5 @@ class WideDeep(RankingModel):
 
 def build_wide_deep_model(feature_columns, model_config):
     return WideDeep(feature_columns, model_config), None, None
+
 ```

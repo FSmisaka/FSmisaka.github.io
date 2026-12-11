@@ -50,4 +50,5 @@ class DeepFM(RankingModel):
 
 def build_deepfm_model(feature_columns, model_config):
     return DeepFM(feature_columns, model_config), None, None
+
 ```

@@ -2,8 +2,8 @@
 layout: handroll-detail
 title: "【5】最长回文子串"
 section: leetcode
-date: 2026-03-22
-order: 20260322
+date: 2023-07-25
+order: 20230725
 source: "https://github.com/FSmisaka/Algorithm/blob/main/DataStructure/01%20ArraysAndStrings/%E3%80%905%E3%80%91%E6%9C%80%E9%95%BF%E5%9B%9E%E6%96%87%E5%AD%90%E4%B8%B2.md"
 ---
 
