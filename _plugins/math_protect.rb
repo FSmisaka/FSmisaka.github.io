@@ -7,12 +7,12 @@
 #   2. Pipes (|) inside $...$    → kramdown parses as table cell separators
 #
 # Strategy:
-#   Use a character-by-character state machine to find all $...$ spans, then:
+#   Use a character-by-character scan to find math spans, then:
+#   - Escape the TeX for HTML text so operators such as < survive HTML parsing
 #   - Replace | → Unicode Private Use Area placeholder (restored post-render)
 #   - Wrap the span in {::nomarkdown}...{:/} (kramdown passes it through verbatim)
-#
-# The state-machine approach is 100% reliable — no regex edge cases with
-# nested braces, newlines, or adjacent delimiters.
+
+require 'cgi'
 
 module MathProtect
   PIPE_PLACEHOLDER = ""  # U+E001 — won't appear in real content
@@ -25,12 +25,12 @@ module MathProtect
       inner = content[(open_pos + display)..(close_pos - display)]
       next if inner.nil? || inner.empty?
 
-      # Replace | with placeholder (so they don't become table separators)
-      fixed = inner.gsub('|', PIPE_PLACEHOLDER)
+      # The placeholder keeps pipes out of kramdown's table parsing.
+      escaped = CGI.escapeHTML(inner).gsub('|', PIPE_PLACEHOLDER)
 
       # Build the wrapped span
       delim = display == 2 ? '$$' : '$'
-      wrapped = "{::nomarkdown}#{delim}#{fixed}#{delim}{:/}"
+      wrapped = "{::nomarkdown}#{delim}#{escaped}#{delim}{:/}"
 
       # Replace in content
       content[open_pos..close_pos] = wrapped
