@@ -19,6 +19,38 @@
   excerpt: "【20261203】提出一种句子级信用分配的方案，即有句子相比没有句子在 Teacher Forcing 下预测 SID 的似然概率之差；作者在理论上证明了最大化 Predictive Gain 与最小化推理后预测分布与真实下一物品分布之间的 KL 散度的等价性"
   file: "2026-gainreason-review"
 
+- title: "LONGER: Scaling Up Long Sequence Modeling in Industrial Recommenders"
+  year: 2025
+  category: "recommender-system"
+  model: "LONGER"
+  venue: "RecSys"
+  excerpt: "【20261119】"
+  file: "2025-longer-review"
+
+- title: "MixFormer: Co-Scaling Up Dense and Sequence in Industrial Recommenders"
+  year: 2026
+  category: "recommender-system"
+  model: "MixFormer"
+  venue: "KDD"
+  excerpt: "【20261019】"
+  file: "2026-mixformer-review"
+
+- title: "EST: Towards Efficient Scaling Laws in Click-Through Rate Prediction via Unified Modeling"
+  year: 2026
+  category: "recommender-system"
+  model: "EST"
+  venue: "KDD"
+  excerpt: "【20261016】"
+  file: "2026-est-review"
+
+- title: "OneTrans: Unified Feature Interaction and Sequence Modeling with One Transformer in Industrial Recommender"
+  year: 2026
+  category: "recommender-system"
+  model: "OneTrans"
+  venue: "WWW"
+  excerpt: "【20261015】"
+  file: "2026-onetrans-review"
+
 - title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"
   year: 2024
   category: "reinforcement-learning"
