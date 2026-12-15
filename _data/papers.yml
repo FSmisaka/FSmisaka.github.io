@@ -32,7 +32,7 @@
   category: "recommender-system"
   model: "MixFormer"
   venue: "KDD"
-  excerpt: "【20261019】"
+  excerpt: "【20261019】让 NS-Token 作为 Query，S-Token 作为 K 和 V，每一轮 MixFormer 本质就是在算 QKV"
   file: "2026-mixformer-review"
 
 - title: "EST: Towards Efficient Scaling Laws in Click-Through Rate Prediction via Unified Modeling"
@@ -48,7 +48,7 @@
   category: "recommender-system"
   model: "OneTrans"
   venue: "WWW"
-  excerpt: "【20261015】"
+  excerpt: "【20261015】让 NS-Token 和 S-Token 做 Mixed Causal Attention 以充分交互，其中 S-Token 始终看不到 NS-Token；【优化】Pyramid 结构：随着模块加深，参与计算的 S-Token 越来越少；KV Cache：同一波 S-Token 会和很多不同 NS-Token 算 CTR，而 S-Token 是始终不变的，因此它们的 Attention 计算可以缓存下来"
   file: "2026-onetrans-review"
 
 - title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"
