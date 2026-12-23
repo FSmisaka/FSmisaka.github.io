@@ -24,7 +24,7 @@
   category: "recommender-system"
   model: "LONGER"
   venue: "RecSys"
-  excerpt: "【20261119】"
+  excerpt: "【20261119】Token Merge：把 L x d 的序列改为 L/K x Kd 的序列，减少 Transformer 计算量"
   file: "2025-longer-review"
 
 - title: "MixFormer: Co-Scaling Up Dense and Sequence in Industrial Recommenders"
@@ -40,7 +40,7 @@
   category: "recommender-system"
   model: "EST"
   venue: "KDD"
-  excerpt: "【20261016】"
+  excerpt: "【20261016】[LCA]: 让 NS-Token 通过 Cross-Attention 从 S-Token 中提取信息; [CSA]: 让 S-Token 通过基于语义相似度的 Top-K Sparse Attention 实现序列内部交互，去除冗余的 Attention 计算"
   file: "2026-est-review"
 
 - title: "OneTrans: Unified Feature Interaction and Sequence Modeling with One Transformer in Industrial Recommender"
